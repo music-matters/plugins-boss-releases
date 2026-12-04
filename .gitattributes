@@ -1,0 +1,3 @@
+# The signed manager list must be served byte-exact, or its signature fails.
+managers.json -text
+managers.json.sig -text

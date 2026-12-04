@@ -1,0 +1,198 @@
+{
+  "format": 1,
+  "managers": [
+    {
+      "id": "waves_central",
+      "name": "Waves Central",
+      "vendors": [
+        "Waves"
+      ],
+      "aliases": [],
+      "name_prefixes": []
+    },
+    {
+      "id": "ua_connect",
+      "name": "UA Connect",
+      "vendors": [
+        "Universal Audio"
+      ],
+      "aliases": [],
+      "name_prefixes": [
+        "uaudio_"
+      ]
+    },
+    {
+      "id": "complete_access_hub",
+      "name": "Complete Access Hub",
+      "vendors": [
+        "Slate Digital",
+        "SSL",
+        "Solid State Logic",
+        "Harrison",
+        "sonible",
+        "Eiosis"
+      ],
+      "aliases": [],
+      "name_prefixes": []
+    },
+    {
+      "id": "native_access",
+      "name": "Native Access",
+      "vendors": [
+        "Native Instruments",
+        "iZotope"
+      ],
+      "aliases": [],
+      "name_prefixes": []
+    },
+    {
+      "id": "softube_central",
+      "name": "Softube Central",
+      "vendors": [
+        "Softube"
+      ],
+      "aliases": [],
+      "name_prefixes": []
+    },
+    {
+      "id": "ik_product_manager",
+      "name": "IK Product Manager",
+      "vendors": [
+        "IK Multimedia"
+      ],
+      "aliases": [],
+      "name_prefixes": []
+    },
+    {
+      "id": "arturia",
+      "name": "Arturia Software Center",
+      "vendors": [
+        "Arturia"
+      ],
+      "aliases": [],
+      "name_prefixes": []
+    },
+    {
+      "id": "plugin_alliance",
+      "name": "Plugin Alliance Installation Manager",
+      "vendors": [
+        "Plugin Alliance",
+        "Brainworx"
+      ],
+      "aliases": [
+        "plugin alliance/installation manager"
+      ],
+      "name_prefixes": []
+    },
+    {
+      "id": "izotope_portal",
+      "name": "iZotope Product Portal",
+      "vendors": [
+        "iZotope"
+      ],
+      "aliases": [],
+      "name_prefixes": []
+    },
+    {
+      "id": "antares",
+      "name": "Auto-Tune Central",
+      "vendors": [
+        "Antares"
+      ],
+      "aliases": [
+        "antares central"
+      ],
+      "name_prefixes": []
+    },
+    {
+      "id": "spitfire",
+      "name": "Spitfire Audio",
+      "vendors": [
+        "Spitfire"
+      ],
+      "aliases": [],
+      "name_prefixes": []
+    },
+    {
+      "id": "toontrack",
+      "name": "Toontrack Product Manager",
+      "vendors": [
+        "Toontrack"
+      ],
+      "aliases": [],
+      "name_prefixes": []
+    },
+    {
+      "id": "steinberg",
+      "name": "Steinberg Download Assistant",
+      "vendors": [
+        "Steinberg"
+      ],
+      "aliases": [],
+      "name_prefixes": []
+    },
+    {
+      "id": "inmusic",
+      "name": "inMusic Software Center",
+      "vendors": [
+        "AIR Music",
+        "inMusic"
+      ],
+      "aliases": [],
+      "name_prefixes": []
+    },
+    {
+      "id": "slate_audio_center",
+      "name": "Steven Slate Audio Center",
+      "vendors": [
+        "Steven Slate"
+      ],
+      "aliases": [],
+      "name_prefixes": []
+    },
+    {
+      "id": "line6_central",
+      "name": "Line 6 Central",
+      "vendors": [
+        "Line 6"
+      ],
+      "aliases": [],
+      "name_prefixes": []
+    },
+    {
+      "id": "cakewalk_product_center",
+      "name": "Cakewalk Product Center",
+      "vendors": [
+        "Cakewalk",
+        "BandLab"
+      ],
+      "aliases": [],
+      "name_prefixes": []
+    },
+    {
+      "id": "black_salt_hub",
+      "name": "Black Salt Audio Hub",
+      "vendors": [
+        "Black Salt Audio"
+      ],
+      "aliases": [],
+      "name_prefixes": []
+    },
+    {
+      "id": "uvi_portal",
+      "name": "UVI Portal",
+      "vendors": [
+        "UVI"
+      ],
+      "aliases": [],
+      "name_prefixes": []
+    },
+    {
+      "id": "ilok",
+      "name": "iLok License Manager",
+      "vendors": [],
+      "aliases": [],
+      "name_prefixes": []
+    }
+  ]
+}
