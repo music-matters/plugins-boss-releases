@@ -1,6 +1,6 @@
 {
-    "version":  "0.9.0-beta.1",
-    "url":  "https://github.com/music-matters/plugins-boss-releases/releases/tag/v0.9.0-beta.1",
-    "notes":  "First public beta.",
-    "important":  false
+  "version": "0.9.0-beta.6",
+  "url": "https://github.com/music-matters/plugins-boss-releases/releases/tag/v0.9.0-beta.6",
+  "notes": "- The installer and the app are now signed by Musik-Matters LLC.\n- New Settings page: choose your DAWs, turn the online checks on or off, and add scan folders.\n- Settings › Troubleshooting makes a support file to send us. Personal details are taken out, and your plugin list is only included if you tick it.\n- LUNA is supported: detected, opened from the sidebar, and its plugins checked. Studio One versions show as their own DAWs.\n- The Updates page is a short list of what can be updated, including manager apps and each DAW's installed version. UVI Portal is recognized.\n- Medium, Low and Info issues can be acknowledged to hide them.\n- Open your DAWs from the sidebar.\n- Faster scans: plugin files that haven't changed aren't read again.\n- Installs to Program Files by default (\"Install for me only\" is still offered). Uninstalling can also remove scan results and settings; quarantined plugins are always kept.\n\n**Known issues**\n\n- McAfee may flag Plugins Boss.exe. It's a false positive; the app is signed by Musik-Matters LLC.\n- Windows SmartScreen may still warn for a while, until the new signature builds a reputation.\n- Quarantining plugins in C:\\Program Files needs Plugins Boss to run as administrator.\n- Studio One 2–6 detection is untested.",
+  "important": false
 }
